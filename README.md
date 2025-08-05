@@ -1,2 +1,5 @@
-# SQL_Student_Project
-A simple SQL practice project for student data management using DDL and DML queries.
+git init
+git remote add origin https://github.com/YOUR_USERNAME/SQL_Student_Project.git
+git add .
+git commit -m "Initial commit: Added SQL queries and README"
+git push -u origin master
